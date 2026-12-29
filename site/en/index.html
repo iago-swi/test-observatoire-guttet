@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guttet Observatory | Public nights and telescope rental above the Rhône valley</title>
+<meta name="description" content="A public observatory at 1,400 m in Guttet, Valais. Look through an 80 cm telescope on Friday and Saturday nights, or rent an astrophotography rig and shoot your own.">
+<meta name="theme-color" content="#0a0f1e">
+<link rel="alternate" hreflang="fr-CH" href="../fr/index.html">
+<link rel="alternate" hreflang="de-CH" href="../de/index.html">
+<link rel="alternate" hreflang="en" href="../en/index.html">
+<link rel="alternate" hreflang="x-default" href="../index.html">
+<link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+<link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../images/s1-scene-3840.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<div id="stage-loader" aria-hidden="true"><span class="loader-mark">Guttet</span></div>
+
+<!-- ===== Fixed stage: every picture layer lives in a shared 16:9 frame ===== -->
+<div id="stage">
+
+  <!-- Scene 1: cover, night over the Valais Alps -->
+  <div class="grp" id="g-s1a" data-focus="0.60">
+    <img class="layer" id="s1-scene" src="../images/s1-scene-3840.webp" alt="" fetchpriority="high">
+  </div>
+  <!-- The cover title sits between the sky and the ridge in the layer stack -->
+  <div id="cover-title-slot"><h1 class="cover-title" id="h-cover" data-qa-label="cover title">Guttet</h1></div>
+  <div class="grp" id="g-s1b" data-focus="0.60">
+    <img class="layer" id="s1-mid" src="../images/s1-mid-3840.webp" alt="">
+  </div>
+
+  <!-- Scene 2: dusk over the Rhône valley -->
+  <div class="grp" id="g-s2" data-focus="0.44">
+    <img class="layer" id="s2-scene" src="../images/s2-scene-3840.webp" alt="">
+    <img class="layer" id="s2-mid" src="../images/s2-mid-3840.webp" alt="">
+    <img class="layer" id="s2-near" src="../images/s2-near-3840.webp" alt="">
+  </div>
+
+  <!-- Scene 3: inside the dome. The sky plate stays on for scene 4. -->
+  <div class="grp" id="g-s3" data-focus="0.58">
+    <img class="layer" id="sky" src="../images/sky-scene-3840.webp" alt="">
+    <img class="layer" id="s3-mid" src="../images/s3-mid-3840.webp" alt="">
+    <img class="layer" id="s3-near" src="../images/s3-near-3840.webp" alt="">
+  </div>
+
+  <!-- Scene 4: the terrace -->
+  <div class="grp" id="g-s4" data-focus="0.62">
+    <img class="layer" id="s4-mid" src="../images/s4-mid-3840.webp" alt="">
+    <img class="layer" id="s4-near" src="../images/s4-near-3840.webp" alt="">
+  </div>
+
+  <!-- Scene 5: first light -->
+  <div class="grp" id="g-s5" data-focus="0.66">
+    <img class="layer" id="s5-scene" src="../images/s5-scene-3840.webp" alt="">
+    <img class="layer" id="s5-mid" src="../images/s5-mid-3840.webp" alt="">
+    <img class="layer" id="s5-near" src="../images/s5-near-3840.webp" alt="">
+  </div>
+
+  <!-- Transition props -->
+  <div class="grp" id="g-wipes" data-focus="0.5">
+    <img class="layer" id="t2-wipe" src="../images/t2-wipe-3840.webp" alt="">
+    <img class="layer" id="s1-near" src="../images/s1-near-3840.webp" alt="">
+  </div>
+</div>
+
+<!-- ===== Chrome: hidden on the cover, corner anchors after that ===== -->
+<header id="chrome">
+  <a class="brand-mark" href="#top" data-jump="0">Guttet Observatory</a>
+  <nav class="chrome-actions" aria-label="Bookings">
+    <a class="btn btn-line" href="equipment.html">Rent a rig</a>
+    <a class="btn btn-solid" href="nights.html">Reserve a night</a>
+  </nav>
+</header>
+
+<!-- ===== Copy ===== -->
+<main id="copy">
+
+  <section class="beat beat-cover" id="beat-1" aria-labelledby="h-cover">
+    <div class="cover-line">
+      <p class="cover-tag">A public observatory at 1,400 m, above the Rhône valley.</p>
+      <p class="mono cover-coord">46.32° N &nbsp; 7.67° E &nbsp; Valais, Switzerland</p>
+    </div>
+  </section>
+
+  <section class="beat beat-right" id="beat-2" aria-labelledby="h-2">
+    <h2 id="h-2">Dry air, a dark valley, steady stars</h2>
+    <p>Valais gets less rain than anywhere else in Switzerland, and our terrace sits above the valley haze. On most clear nights you can follow the Milky Way from one ridge to the other with the naked eye.</p>
+    <p class="mono fact">About 150 clear nights a year</p>
+  </section>
+
+  <section class="beat beat-left-mid" id="beat-3" aria-labelledby="h-3">
+    <h2 id="h-3">Look through an 80 cm telescope</h2>
+    <p>The main mirror gathers about 13,000 times more light than your eye. On public nights we point it at whatever is best that week: Saturn’s rings, a globular cluster, a galaxy 30 million light years away.</p>
+    <div class="beat-actions">
+      <a class="btn btn-solid" href="nights.html">See the next public nights</a>
+      <button class="btn btn-line" type="button" id="red-toggle" aria-pressed="false">Switch to red light</button>
+    </div>
+  </section>
+
+  <section class="beat beat-left-top has-veil" id="beat-4" aria-labelledby="h-4">
+    <h2 id="h-4">No telescope? Rent ours by the night</h2>
+    <p>Pick a mount, a telescope and a camera from our shelf and set up on the terrace. We polar-align it with you, and you go home with every frame you shot.</p>
+    <div class="beat-actions">
+      <a class="btn btn-solid" href="equipment.html">Build your rig</a>
+      <span class="mono fact" id="rig-from">Complete rigs from CHF 90 a night</span>
+    </div>
+  </section>
+
+  <section class="beat beat-center has-veil" id="beat-5" aria-labelledby="h-5">
+    <h2 id="h-5">Stay until the peaks turn pink</h2>
+    <p>Public nights run every Friday and Saturday, weather permitting. We keep them to 24 seats, so book a few days ahead.</p>
+    <div class="beat-actions">
+      <a class="btn btn-solid" href="nights.html">Reserve a night</a>
+      <a class="btn btn-line" href="equipment.html">Rent a rig</a>
+      <a class="btn btn-line" href="access.html">Getting here</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-foot" id="site-foot">
+  <p>Guttet Observatory, Lätzi Tolu, 3956 Guttet-Feschel</p>
+  <p class="foot-note">Guttet Observatory is a fictional place, made as a design study. Photography generated with Nano Banana 3.</p>
+  <p class="foot-note foot-version">Guttet Observatory v1.0.0, 2026</p>
+</footer>
+
+<!-- ===== Language: an eyepiece field with one star per language.
+     The field turns so the chosen star sits under the index mark. ===== -->
+<nav class="lang" id="lang" style="--turn:-240deg" aria-label="Language">
+  <div class="lang-wheel">
+    <svg class="lang-lines" viewBox="-54 -54 108 108" aria-hidden="true">
+      <path d="M0 -29.6 L25.63 14.8 L-25.63 14.8 Z"/>
+      <circle cx="-36" cy="-14" r="0.7"/><circle cx="31" cy="-30" r="0.6"/><circle cx="4" cy="38" r="0.7"/>
+      <circle cx="-12" cy="2" r="0.5"/><circle cx="40" cy="8" r="0.5"/><circle cx="-30" cy="33" r="0.6"/>
+    </svg>
+    <a class="lang-star" data-lang="fr" href="../fr/index.html" hreflang="fr-CH" lang="fr" aria-label="Français" style="--a:0deg"><i></i><span>FR</span></a>
+    <a class="lang-star" data-lang="de" href="../de/index.html" hreflang="de-CH" lang="de" aria-label="Deutsch" style="--a:120deg"><i></i><span>DE</span></a>
+    <a class="lang-star" data-lang="en" href="../en/index.html" hreflang="en" lang="en" aria-label="English" aria-current="page" style="--a:240deg"><i></i><span>EN</span></a>
+  </div>
+</nav>
+
+<!-- Scroll track -->
+<div id="track" aria-hidden="true"></div>
+
+<div id="redlight" aria-hidden="true"></div>
+
+<script src="../js/i18n.js"></script>
+<script src="../js/script.js"></script>
+</body>
+</html>

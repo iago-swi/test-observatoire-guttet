@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guttet Observatory</title>
+<meta name="theme-color" content="#0a0f1e">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="alternate" hreflang="fr-CH" href="fr/index.html">
+<link rel="alternate" hreflang="de-CH" href="de/index.html">
+<link rel="alternate" hreflang="en" href="en/index.html">
+<!-- Entry page: sends the visitor to their language. A language chosen earlier
+     with the switcher wins over the browser's own preference. -->
+<script>
+  (function () {
+    var langs = ['fr', 'de', 'en'], pick = null;
+    try { pick = localStorage.getItem('guttet-lang'); } catch (e) {}
+    if (langs.indexOf(pick) < 0) {
+      pick = 'en';
+      var wanted = navigator.languages || [navigator.language || 'en'];
+      for (var i = 0; i < wanted.length; i++) {
+        var l = String(wanted[i]).slice(0, 2).toLowerCase();
+        if (langs.indexOf(l) >= 0) { pick = l; break; }
+      }
+    }
+    location.replace(pick + '/index.html' + location.search);
+  })();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=en/index.html"></noscript>
+<style>
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0a0f1e; color: #f3eee6; font: 1rem/1.5 "Helvetica Neue", Arial, sans-serif; }
+  a { color: inherit; margin: 0 0.6em; }
+</style>
+</head>
+<body>
+<p><a href="fr/index.html" lang="fr">Français</a> <a href="de/index.html" lang="de">Deutsch</a> <a href="en/index.html" lang="en">English</a></p>
+</body>
+</html>
