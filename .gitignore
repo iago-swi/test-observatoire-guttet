@@ -1,0 +1,7 @@
+# Fichiers du système
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Cache local du vérificateur de design
+.impeccable/hook.cache.json

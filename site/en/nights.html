@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reserve a public night | Guttet Observatory</title>
+<meta name="description" content="The next public nights at Guttet Observatory, with the Moon phase and the time full darkness falls. 24 seats, CHF 28.">
+<meta name="theme-color" content="#0a0f1e">
+<link rel="alternate" hreflang="fr-CH" href="../fr/nights.html">
+<link rel="alternate" hreflang="de-CH" href="../de/nights.html">
+<link rel="alternate" hreflang="en" href="../en/nights.html">
+<link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+<link rel="preload" href="../fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="sub sub-nights">
+
+<!-- The photograph of this page. It stays in place and sinks into the night as the page scrolls. -->
+<div class="backdrop" aria-hidden="true">
+  <div class="backdrop-frame">
+    <img class="bk-sky" src="../images/sky-scene-3840.webp" alt="">
+    <img class="bk-s3-mid" src="../images/s3-mid-3840.webp" alt="">
+    <img class="bk-s3-near" src="../images/s3-near-3840.webp" alt="">
+  </div>
+  <div class="backdrop-veil"></div>
+</div>
+
+<header id="chrome">
+  <a class="brand-mark" href="index.html">Guttet Observatory</a>
+  <nav class="chrome-actions" aria-label="Bookings">
+    <a class="btn btn-line" href="equipment.html">Rent a rig</a>
+    <a class="btn btn-solid" href="nights.html" aria-current="page">Reserve a night</a>
+  </nav>
+</header>
+
+<main>
+  <section class="sub-hero">
+    <div class="sub-hero-copy">
+      <h1>Reserve a public night</h1>
+      <p>Every Friday and Saturday we open the dome to 24 guests. Allow two and a half hours under the sky, first on the terrace, then at the 80 cm telescope.</p>
+      <p class="mono fact">CHF 28 a seat. Under 16s pay half, settled at the door.</p>
+    </div>
+  </section>
+
+  <div class="sub-body">
+    <div class="sub-main">
+      <section aria-labelledby="h-evening">
+        <h2 id="h-evening">How the evening goes</h2>
+        <div class="steps3">
+          <div><h3>At dusk, on the terrace</h3><p>We start with the naked eye: the season’s constellations, the planets on show and, when it passes, the Space Station.</p></div>
+          <div><h3>In full darkness, under the dome</h3><p>Everyone takes a turn at the eyepiece of the 80 cm telescope. We point it at two or three objects, chosen by the Moon and the season.</p></div>
+          <div><h3>Before heading down, in the lodge</h3><p>Hot tea, your questions, and the pictures taken that evening.</p></div>
+        </div>
+      </section>
+
+      <form id="night-form" class="sub-main" novalidate>
+        <section aria-labelledby="h-choose">
+          <h2 id="h-choose">Choose a night</h2>
+          <p class="sub-lede">The next six nights, with that evening’s Moon and the time full darkness falls at Guttet.</p>
+          <fieldset class="rows" id="night-list" aria-labelledby="h-choose">
+            <!-- filled by pages.js: Moon phase and darkness time are calculated for Lätzi Tolu -->
+          </fieldset>
+        </section>
+
+        <section aria-labelledby="h-seats">
+          <h2 id="h-seats">Your seats</h2>
+          <div class="form-row">
+            <div class="field">
+              <span class="field-label" id="seats-label">Seats</span>
+              <div class="stepper" role="group" aria-labelledby="seats-label">
+                <button type="button" class="step" data-step="-1" aria-label="One seat fewer">-</button>
+                <output id="seats-out" aria-live="polite">2</output>
+                <button type="button" class="step" data-step="1" aria-label="One seat more">+</button>
+              </div>
+            </div>
+            <div class="field grow">
+              <label class="field-label" for="night-name">Name</label>
+              <input id="night-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field grow">
+              <label class="field-label" for="night-email">Email</label>
+              <input id="night-email" name="email" type="email" autocomplete="email" required>
+            </div>
+          </div>
+        </section>
+      </form>
+
+      <section aria-labelledby="h-scope">
+        <h2 id="h-scope">The 80 cm telescope</h2>
+        <p>A Ritchey-Chrétien on a fork mount, under a 6.5 m dome. It is the instrument of the public nights: you look straight through the eyepiece.</p>
+        <dl class="specs">
+          <div><dt>Optical design</dt><dd>Ritchey-Chrétien</dd></div>
+          <div><dt>Aperture</dt><dd>800 mm</dd></div>
+          <div><dt>Focal length</dt><dd>6400 mm</dd></div>
+          <div><dt>Focal ratio</dt><dd>f/8</dd></div>
+          <div><dt>Light gathered</dt><dd>13,000 times the naked eye</dd></div>
+          <div><dt>Resolving power</dt><dd>0.15″</dd></div>
+          <div><dt>Dome</dt><dd>6.5 m</dd></div>
+          <div><dt>Altitude</dt><dd>1,400 m</dd></div>
+        </dl>
+      </section>
+
+      <section aria-labelledby="h-know">
+        <h2 id="h-know">Good to know</h2>
+        <dl class="specs">
+          <div><dt>Length</dt><dd>About 2½ hours</dd></div>
+          <div><dt>Seats</dt><dd>24 a night</dd></div>
+          <div><dt>Languages</dt><dd>English, French, German</dd></div>
+          <div><dt>Price</dt><dd>CHF 28, half price under 16</dd></div>
+          <div><dt>Wear</dt><dd>Warm clothes, even in July</dd></div>
+          <div><dt>If cloudy</dt><dd>We decide by 3 pm: rebooked or refunded</dd></div>
+        </dl>
+      </section>
+    </div>
+
+    <aside class="sub-aside">
+      <h2>Your night</h2>
+      <ul class="sum-lines" id="sum-night" aria-live="polite"></ul>
+      <p class="total-line"><span>Total</span> <strong id="night-total">CHF 56</strong></p>
+      <p class="foot-note">You pay at the door. We confirm by 3 pm on the day, depending on the sky.</p>
+      <button class="btn btn-solid" type="submit" form="night-form">Request these seats</button>
+      <p class="form-error" id="night-error" role="alert" hidden></p>
+      <p class="sum-done" id="night-done" role="status" hidden></p>
+      <p class="foot-note">This is a design study, so nothing was sent and no seat is held.</p>
+    </aside>
+  </div>
+
+  <nav class="sub-next" aria-label="Other pages">
+    <a class="btn btn-line" href="equipment.html">Rent a rig</a>
+    <a class="btn btn-line" href="access.html">Getting here</a>
+    <a class="btn btn-line" href="index.html">Back to the start</a>
+  </nav>
+</main>
+
+<footer class="sub-foot">
+  <p>Guttet Observatory, Lätzi Tolu, 3956 Guttet-Feschel</p>
+  <p class="foot-note">Guttet Observatory is a fictional place, made as a design study. Photography generated with Nano Banana 3.</p>
+  <p class="foot-note foot-version">Guttet Observatory v1.0.0, 2026</p>
+</footer>
+
+<nav class="lang" id="lang" style="--turn:-240deg" aria-label="Language">
+  <div class="lang-wheel">
+    <svg class="lang-lines" viewBox="-54 -54 108 108" aria-hidden="true">
+      <path d="M0 -29.6 L25.63 14.8 L-25.63 14.8 Z"/>
+      <circle cx="-36" cy="-14" r="0.7"/><circle cx="31" cy="-30" r="0.6"/><circle cx="4" cy="38" r="0.7"/>
+      <circle cx="-12" cy="2" r="0.5"/><circle cx="40" cy="8" r="0.5"/><circle cx="-30" cy="33" r="0.6"/>
+    </svg>
+    <a class="lang-star" data-lang="fr" href="../fr/nights.html" hreflang="fr-CH" lang="fr" aria-label="Français" style="--a:0deg"><i></i><span>FR</span></a>
+    <a class="lang-star" data-lang="de" href="../de/nights.html" hreflang="de-CH" lang="de" aria-label="Deutsch" style="--a:120deg"><i></i><span>DE</span></a>
+    <a class="lang-star" data-lang="en" href="../en/nights.html" hreflang="en" lang="en" aria-label="English" aria-current="page" style="--a:240deg"><i></i><span>EN</span></a>
+  </div>
+</nav>
+
+<div id="redlight" aria-hidden="true"></div>
+
+<script src="../js/i18n.js"></script>
+<script src="../js/pages.js"></script>
+</body>
+</html>
