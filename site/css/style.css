@@ -283,7 +283,7 @@ a.btn { text-decoration: none; }
 .site-foot p { margin: 0; max-width: none; font-size: 0.86rem; line-height: 1.4; text-wrap: balance; }
 .site-foot p:first-child { line-height: 2; }
 /* the version of the site, as on every page footer */
-.foot-version { font-family: var(--mono); font-size: 0.72rem !important; letter-spacing: 0.06em; }
+.foot-version { font-family: var(--mono); font-size: 0.72rem !important; letter-spacing: 0.03em; }
 .site-foot .foot-note { font-size: 0.78rem; color: var(--ink-soft); }
 
 /* the finale sits on a sky that brightens toward the horizon: deepen it gently behind the copy */

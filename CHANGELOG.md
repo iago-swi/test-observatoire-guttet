@@ -1,5 +1,9 @@
 # Journal des versions
 
+## 1.0.1, 29 décembre 2026
+
+- La ligne de version du pied de page est composée un peu plus serré, pour se lire comme le reste du texte.
+
 ## 1.0.0, 29 décembre 2026
 
 Première version du site de l'Observatoire de Guttet, un observatoire public **fictif** situé à Lätzi Tolu, au bord de l'étang de Guttet, en Valais.
