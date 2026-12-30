@@ -1,0 +1,22 @@
+assets : la matière première de l'Observatoire de Guttet
+========================================================
+
+Rien de ce dossier ne va sur le serveur : seul le dossier « site » est à
+mettre en ligne.
+
+Deux sous-dossiers, selon qui a fait le fichier :
+
+input/        Ce que vous fournissez. Les fichiers y restent tels que vous
+              les avez donnés : ils ne sont ni modifiés ni renommés.
+
+              Vide : rien n'a été fourni pour cet essai.
+
+generated/    Ce qui sort d'un outil (Higgsfield, Nano Banana…), même si
+              c'est vous qui l'avez lancé. Ce sont les originaux en pleine
+              définition.
+
+  images/       Les 26 images du site, en PNG : 15 plans pour les tableaux
+                de l'accueil et 11 images de matériel.
+  videos/       Vidéos générées. Vide pour l'instant.
+  SOURCES.md    Pour chaque fichier : l'outil, la date, ce que c'est et où
+                il sert dans le site.

@@ -11,7 +11,7 @@ L'observatoire, son télescope, ses tarifs et ses horaires sont inventés. Les f
 | `site/` | Le site. C'est le seul dossier à mettre en ligne. |
 | `site/fr/`, `site/de/`, `site/en/` | Les mêmes quatre pages dans chaque langue : l'accueil (`index.html`), les soirées publiques (`nights.html`), la location de matériel (`equipment.html`) et l'accès (`access.html`). |
 | `site/css/`, `site/js/`, `site/images/`, `site/fonts/` | La feuille de style, les scripts, les images réduites et les polices, communs aux trois langues. |
-| `assets/images/` | Les 26 images originales en pleine taille : 15 plans pour les tableaux de l'accueil et 11 images de matériel. |
+| `assets/generated/images/` | Les 26 images originales en pleine taille : 15 plans pour les tableaux de l'accueil et 11 images de matériel. |
 
 Le rangement des dossiers est décrit dans [PROJECT_STRUCTURE.md](PROJECT_STRUCTURE.md).
 
